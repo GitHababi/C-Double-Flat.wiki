@@ -15,4 +15,20 @@ Cbb's expression syntax has built-in `+`, `-`, `/`, and `*` operators and parent
 To call a function, you put the identifier and then surround a list of arguments with parenthesis. E.g. `disp_echo("Hello, World");`. 
 
 ### Boolean Expression Syntax
-Cbb has boolean expression
+Cbb supports boolean expressions, with unary and binary expressions. Comparison operators have the highest precedence, valid operators are:
+- `=` equals
+- `!=` not equals
+- `>` greater than
+- `>=` greater than or equal to
+- `<` less than
+- `<=` less than or equal to
+- `&` and
+- `|` or
+There is one unary operator `!` for 'not' that goes before the expression. E.g. `!(1 > 0)`.
+
+## Loop Syntax
+## Repeat Syntax
+## If/Else Syntax
+## Function Declaration Syntax
+## Dispose Syntax
+## AsName Syntax
