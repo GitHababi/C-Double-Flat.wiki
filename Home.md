@@ -7,6 +7,8 @@ Cbb is an interpreted language with all components written by hand in C#. This a
 ## Hello, world!
 The "Hello world" program is often used to demonstrate syntax in programming languages. This is how it is written in Cbb:
 
-`disp_echo<-("Hello, World!");`
+`disp_echo("Hello, World!");`
 
-*Explanation*: The Function `disp_echo` is called with parameters `"Hello, World"`, which then prints it into the console. Though the `<-` token may be a new sight to programmers, this is a fairly common way that this can be written in many languages.
+*Explanation*: The Function `disp_echo` is called with parameters `"Hello, World"`, which then prints it into the console. This is a fairly common way that this can be written in many languages.
+
+Continue onto the next section: [Syntax](https://github.com/GitHababi/C-Double-Flat/wiki/Syntax/)
