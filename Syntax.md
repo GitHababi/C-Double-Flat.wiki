@@ -1,6 +1,6 @@
 # Syntax
 
-Syntax in Cbb has a fairly straightforward syntax, similar to that of python. All statements in Cbb are finished with a semicolon (`;`), but this may be omitted in cases where the syntax is ambiguous. Blocks of code are surrounded by `{` and `}`. 
+Syntax in Cbb has a fairly straightforward syntax, similar to that of python. All statements in Cbb are finished with a semicolon (`;`), but this may be omitted in cases where the syntax is unambiguous. Blocks of code are surrounded by `{` and `}`. 
 
 ### Statement ambiguity
 It is important to understand that the Cbb interpreter does not read newlines, so if the code is ambiguous if it was written in one line, then it would be possibly misinterpreted. For example, see the following code:
@@ -52,3 +52,5 @@ The Dispose statement can be used to 'dispose' or 'delete' a variable once it is
 In places where identifiers or variables are referenced, the `asname` expression can be used instead. For example, the function `square(x): return x * x` can be rewritten as `asname("square")(x): return x * x`. What is in the parenthesis of the asname expression is what is evaluated at runtime to produce a valid identifier, but if the identifier is NOT valid (i.e., reserved keywords or a string of digits) it will always return 0 or if being assigned to, it will simply not store it.
 
 Hopefully, my English did not cause any brain rot in anyone potentially interested in this. Feel free to edit and expand upon what's written here if you understand or can explain the language better.
+
+Continue onto the next section: [Custom Libraries](https://github.com/GitHababi/C-Double-Flat/wiki/Custom-Libraries/)
